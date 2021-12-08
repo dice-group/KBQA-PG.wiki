@@ -21,7 +21,9 @@ Put these two directories under KBQA/appA/data/your_model/ and change `args.inpu
 
 ## depolyment in VM
 The additional step to depoly it locally is to send the model to send the model to our VM: kbqa_mngr@kbqa-pg.cs.upb.de. I used [sftp](https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html) to transfer the model to KBQA/appA/data/qald8. _(Tipp1: use `put -r folder_name` to transfer a whole directory. Tipp2: create pickle_objects and training_checkpoints first and put model in them directly, because the folder is not transfered, but only the files in it, even with `-r`)_
+
 Then, change `args.input` in interpreter to 'data/your_model'. 
+
 Finally, build new docker image and start the server. 
 
 # Gerbil evaluation
