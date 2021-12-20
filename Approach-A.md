@@ -31,11 +31,16 @@ Finally, build new docker image and start the server.
 * Gerbil webinterface: http://gerbil-qa.cs.upb.de:8080/gerbil/config
 * Dataset: upload data set in qald json format
 * System: http://kbqa-pg.cs.upb.de/appA/
+
 _Tipp: the server must be started following the previous instruction_
 
 ## Results
 ### 06.12.2021
 http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202112060007
-model: trained with qald8 with 8 epochs
+model: trained with qald8 for 8 epochs
 test data set: qald-8-test
 
+### 20.12.2021
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202112200007
+model: nspm dbpedia spotlight version trained with all qald 8 and 9 train and test data for 100 epochs
+test data set: qald-8-test
