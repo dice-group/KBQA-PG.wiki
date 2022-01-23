@@ -60,3 +60,11 @@ http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230018
 > model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
 
 > test data set: qald-9-test
+
+http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230020
+
+> model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
+
+> fixed error caused by OFFSET and LIMIT
+
+> test data set: qald-8-test 
