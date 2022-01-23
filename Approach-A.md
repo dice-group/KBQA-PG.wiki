@@ -44,3 +44,8 @@ test data set: qald-8-test
 http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202112200007
 model: nspm dbpedia spotlight version trained with all qald 8 and 9 train and test data for 100 epochs
 test data set: qald-8-test
+
+### 23.01.2022
+http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230016
+model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
+test data set: qald-8-test
