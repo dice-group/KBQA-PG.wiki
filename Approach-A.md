@@ -37,19 +37,26 @@ _Tipp: the server must be started following the previous instruction_
 ## Results
 ### 06.12.2021
 http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202112060007
-model: trained with qald8 for 8 epochs
-test data set: qald-8-test
+
+> model: trained with qald8 for 8 epochs
+
+> test data set: qald-8-test
 
 ### 20.12.2021
 http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202112200007
-model: nspm dbpedia spotlight version trained with all qald 8 and 9 train and test data for 100 epochs
-test data set: qald-8-test
+
+> model: nspm dbpedia spotlight version trained with all qald 8 and 9 train and test data for 100 epochs
+
+> test data set: qald-8-test
 
 ### 23.01.2022
 http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230016
-model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
-test data set: qald-8-test
+> model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
+
+> test data set: qald-8-test
 
 http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230017
-model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
-test data set: qald-9-test
+
+> model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
+
+> test data set: qald-9-test
