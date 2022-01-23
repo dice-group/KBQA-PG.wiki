@@ -49,3 +49,7 @@ test data set: qald-8-test
 http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230016
 model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
 test data set: qald-8-test
+
+http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230017
+model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
+test data set: qald-9-test
