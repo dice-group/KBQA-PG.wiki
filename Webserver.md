@@ -1,5 +1,5 @@
 # Microservices
-We use a nginx server to host our services.
+We use an nginx server to host our services.
 The webserver runs on port 80 and is available on the web [http://kbqa-pg.cs.upb.de/](http://kbqa-pg.cs.upb.de/).
 
 Through our webserver different microservices are available on the following URLs:
