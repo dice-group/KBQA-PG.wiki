@@ -17,12 +17,21 @@ Approach A uses [Neural SPARQL Machine](https://medium.com/liber-ai/what-is-a-ne
 Once the model is trained by the learner, you will see two new directories: pickle_objects and training_checkpoints, which contain the trained model. 
 
 ## usage in local machine
-Put these two directories under KBQA/appA/data/your_model/ and change `args.input='data/qald8'` in line 144 in `interpreter_pt_model.py` to `args.input='data/your_model'`. Then, build the docker image again using `docker-compose build` and start the server using `docker-compose up`. 
+Put these two directories under `KBQA/resources/approach_a/data/your_model/` and change `model_dir` and `input_dir` in interpreter to `data/your_model`.
+
+In `kbqa/docker-compose` the volumes are defined. For local we need `- ./resources/approach_a/data:/data` and comment `- ${RESOURCE_PATH}/approach_a/data:/data`.
+
+Then, build the docker image again using `docker-compose build` and start the server using `docker-compose up`. 
 
 ## depolyment in VM
-The additional step to depoly it locally is to send the model to send the model to our VM: kbqa_mngr@kbqa-pg.cs.upb.de. I used [sftp](https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html) to transfer the model to KBQA/appA/data/qald8. _(Tipp1: use `put -r folder_name` to transfer a whole directory. Tipp2: create pickle_objects and training_checkpoints first and put model in them directly, because the folder is not transfered, but only the files in it, even with `-r`)_
+The develop branch is synchronized with `\kbqa` folder. 
 
-Then, change `args.input` in interpreter to 'data/your_model'. 
+The additional step to depoly it locally is to send the model to send the model to our VM: kbqa_mngr@kbqa-pg.cs.upb.de. 
+You can use [sftp](https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html) to transfer the trained model to `/resources/approach_a/data`. 
+
+_(Tipp: use `put -r folder_name` to transfer a whole directory.)_
+
+Then, change `model_dir` and `input_dir` in interpreter to `data/your_model`. 
 
 Finally, build new docker image and start the server. 
 
