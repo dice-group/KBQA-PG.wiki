@@ -17,7 +17,7 @@ Contains a GitHub Actions runner handling the dev deployment.
 ### resources
 The resources folder used by the dev deployment. 
 ## kbqa 
-Contains a clone of the kbqa folder of this repository.
+Contains a clone of this repository.
 ## master 
 Hosting of release builds.
 ### actions-runner 
