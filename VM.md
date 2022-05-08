@@ -19,9 +19,11 @@ The resources folder used by the dev deployment.
 ## kbqa 
 Contains a clone of this repository.
 ## master 
-Contains a GitHub Actions runner handling the release deployment. 
+Hosting of release builds.
+### actions-runner 
+Contains a GitHub Actions runner handling the master / release deployment. 
 ### resources
-The resources folder used by the release / master deployment. 
+The resources folder used by the release deployment. 
 ## nspm 
 ## resources 
 The general resources folder. Currently used by the dev and master deployment.
