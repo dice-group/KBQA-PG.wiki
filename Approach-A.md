@@ -73,15 +73,28 @@ http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230018
 
 http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230020
 
-> model: nspm dbpedia spotlight version trained with 7000+ templates for 100 epochs
+> model: nspm dbpedia spotlight version trained on 7000+ templates for 100 epochs
 
 > fixed error caused by OFFSET and LIMIT
 
 > test data set: qald-8-test 
 
+### 19.05.2022
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202205190000
+
+> model: pegasus transformer trained on dataset with 7000+ templates
+
+> test data set: qald-8-test 
+
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202205190001
+
+> model: pegasus transformer trained on dataset with 7000+ templates
+
+> test data set: qald-9-test 
+
 ### 14.06.2022
 http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202206140011
 
-> model: pegasus transformer trained with qald8
+> model: pegasus transformer trained on qald8
 
 > test data set: qald-8-test
