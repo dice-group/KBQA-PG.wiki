@@ -22,9 +22,10 @@ Once the model is trained, there are several checkpoints folders, usually choose
 The develop branch is synchronized with `\kbqa` folder. 
 
 The additional step to depoly it locally is to send the model to send the model to our VM: kbqa_mngr@kbqa-pg.cs.upb.de. 
-You can use [sftp](https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html) to transfer the trained model to `/resources/approach_a/data`. 
+You can use [sftp](https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoaccess-14.html) to transfer the trained model to `/resources/approach_a/data`. Please create a repository for your new checkpoint named by checkpoint_[training_data] and store the checkpoint data there. 
 
-_(Tipp: use `put -r folder_name` to transfer a whole directory.)_
+_(Tipp: use `put -r folder_name` to transfer a whole directory or upload tar.gz file and unzip it in VM)_
+
 
 Interpreter loads the checkpoint in `resources/approach_a/data/checkpoint`. 
 Other checkpoints can be saved in VM as well. 
