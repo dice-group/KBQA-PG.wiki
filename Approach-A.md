@@ -26,8 +26,9 @@ You can use [sftp](https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoa
 
 _(Tipp: use `put -r folder_name` to transfer a whole directory.)_
 
-Interpreter loads the checkpoint in resources/approach_a/data/checkpoint. 
+Interpreter loads the checkpoint in `resources/approach_a/data/checkpoint`. 
 Other checkpoints can be saved in VM as well. 
+
 To switch to another checkpoint without losing existing checkpoint, do thing following step:
 * `rm checkpoint/*` to remove the content in checkpoint repository
 * `cp -a checkpoint_[training_data]/* checkpoint` to copy the wanted checkpoint data into checkpoint repository
