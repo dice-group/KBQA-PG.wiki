@@ -8,20 +8,15 @@ Approach A uses [Neural SPARQL Machine](https://medium.com/liber-ai/what-is-a-ne
 
 ## qald data set to templates
 
-## templates to data set
-
+use generate_csv.py to convert a qald dataset or lcqald dataset to a dataset in csv format containing a column of question and a column of query with placeholders.
+Since this conversion doesn't work perfectly, some prefixes may not be removed and some entities are not detected. A manual check afterwards could provide a better dataset. 
 
 # depoly trained model
 
 ## model
-Once the model is trained by the learner, you will see two new directories: pickle_objects and training_checkpoints, which contain the trained model. 
+Once the model is trained, there are several checkpoints folders, usually choose the latest one for deployment. 
 
 ## usage in local machine
-Put these two directories under `KBQA/resources/approach_a/data/your_model/` and change `model_dir` and `input_dir` in interpreter to `data/your_model`.
-
-In `kbqa/docker-compose` the volumes are defined. For local we need `- ./resources/approach_a/data:/data` and comment `- ${RESOURCE_PATH}/approach_a/data:/data`.
-
-Then, build the docker image again using `docker-compose build` and start the server using `docker-compose up`. 
 
 ## depolyment in VM
 The develop branch is synchronized with `\kbqa` folder. 
@@ -31,19 +26,25 @@ You can use [sftp](https://docs.oracle.com/cd/E26502_01/html/E29001/remotehowtoa
 
 _(Tipp: use `put -r folder_name` to transfer a whole directory.)_
 
-Then, change `model_dir` and `input_dir` in interpreter to `data/your_model`. 
+Interpreter loads the checkpoint in resources/approach_a/data/checkpoint. 
+Other checkpoints can be saved in VM as well. 
+To switch to another checkpoint without losing existing checkpoint, do thing following step:
+* `rm checkpoint/*` to remove the content in checkpoint repository
+* `cp -a checkpoint_[training_data]/* checkpoint` to copy the wanted checkpoint data into checkpoint repository
+* `docker kill $(docker ps)` to stop all running docker containers
+* go to GitHub Actions and run deployment workflow once to restart all services
 
-Finally, build new docker image and start the server. 
 
 # Gerbil evaluation
 ## Configuration
 * Gerbil webinterface: http://gerbil-qa.cs.upb.de:8080/gerbil/config
 * Dataset: upload data set in qald json format
-* System: http://kbqa-pg.cs.upb.de/appA/
+* System: http://kbqa-pg.cs.upb.de/dev/appA/
 
 _Tipp: the server must be started following the previous instruction_
 
 ## Results
+
 ### 06.12.2021
 http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202112060007
 
@@ -77,3 +78,10 @@ http://gerbil-qa.aksw.org/gerbil/experiment?id=202201230020
 > fixed error caused by OFFSET and LIMIT
 
 > test data set: qald-8-test 
+
+### 14.06.2022
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202206140011
+
+> model: pegasus transformer trained with qald8
+
+> test data set: qald-8-test
