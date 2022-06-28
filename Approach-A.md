@@ -100,3 +100,31 @@ http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202206140011
 > model: pegasus transformer trained on qald8
 
 > test data set: qald-8-test
+
+### 17.06.2022
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202206160007
+
+> model: pegasus transformer trained on qald9
+
+> test data set: qald-9-test
+
+### 17.06.2022
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202206170005
+
+> model: pegasus transformer trained on qald9 (German)
+
+> test data set: qald-9-test (German)
+
+### 27.06.2022
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202206270019
+
+> model: pegasus transformer pre-trained on lcqald and fine tuned with qald8
+
+> test data set: qald-8-test
+
+### 27.06.2022
+http://gerbil-qa.cs.upb.de:8080/gerbil/experiment?id=202206270048
+
+> model: pegasus transformer pre-trained on lcqald and fine tuned with qald9
+
+> test data set: qald-9-test
